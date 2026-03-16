@@ -1,0 +1,45 @@
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ─── Virtual Environment ─────────────────────────────────────────────────────
+venv/
+.venv/
+ENV/
+
+# ─── Data Files (too large for git) ──────────────────────────────────────────
+*.parquet
+data/*.parquet
+
+# ─── Model Checkpoints (too large for git) ───────────────────────────────────
+lightning_logs/
+models/lightning_logs/
+*.ckpt
+
+# ─── Saved Scalers ───────────────────────────────────────────────────────────
+*.pkl
+data/*.pkl
+
+# ─── Jupyter Notebook Checkpoints ────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ─── IDE / Editor ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── OS Files ────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Streamlit ───────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ─── Exploration / Scratch ───────────────────────────────────────────────────
+exploration/
+Rough/
